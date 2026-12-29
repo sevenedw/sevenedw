@@ -45,11 +45,6 @@ Mata Kuliah **Ekonometrika Deret Waktu**
   </tr>
 </table>
 
-## 📚 About This Review
-
-This repository contains the group review of the paper:
-
-> Makridakis, S., Chatfield, C., Hibon, M., Lawrence, M., Mills, T., Ord, K., & Simmons, L. (1993). **M2 – Competition: A Real-Time Judgmentally Based Forecasting Study.** *International Journal of Forecasting, 9*, 5–22.
 
 ## 👨‍🏫 Lecturer
 
