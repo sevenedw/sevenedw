@@ -1,10 +1,6 @@
 <div align="center">
 
-# Kelompok 7 | M2 Competition
-
-### A Real-Time Judgmentally Based Forecasting Study
-
-**Review Paper — International Journal of Forecasting (1993)**
+# Kelompok 7
 
 Institut Teknologi Sepuluh Nopember  
 Mata Kuliah **Ekonometrika Deret Waktu**
